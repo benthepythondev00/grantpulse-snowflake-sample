@@ -1,6 +1,6 @@
 {
   "job": "job_ab15e6d58c7b4fd9",
-  "generated_at": "2026-12-27T19:57:10+00:00",
+  "generated_at": "2026-12-27T19:58:19+00:00",
   "source_api": "https://grants.listingrail.com/api/grants",
   "row_count": 308,
   "source_total_reported": 308,
@@ -337,6 +337,11 @@
       "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/grantpulse-logo-512.png",
       "status": 200,
       "bytes": 8859
+    },
+    {
+      "url": "https://github.com/benthepythondev00/grantpulse-snowflake-sample/blob/main/DATASET.md",
+      "status": 200,
+      "bytes": 218833
     }
   ],
   "unverified_probe_note": "https://www.snowflake.com/marketplace/standard-agreement/ returned HTTP 403 to curl (CDN protection) and is referenced by the Snowflake docs only; Provider Studio offers the same Standard Agreement as a selectable legal term."
