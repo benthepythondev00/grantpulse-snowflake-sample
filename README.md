@@ -7,6 +7,7 @@ Real 308-row snapshot of open US federal grant opportunities from the GrantPulse
 - Raw JSONL mirror: https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/grantpulse-us-federal-grant-opportunities-sample.jsonl
 - Raw metadata card: https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/metadata-card.json
 - Raw JSON Schema: https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/schema.json
+- Raw dataset documentation: https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/DATASET.md
 - CSV file: `grantpulse-us-federal-grant-opportunities-sample.csv` (116,609 bytes)
 - JSONL file: `grantpulse-us-federal-grant-opportunities-sample.jsonl` (237,574 bytes)
 - JSON Schema: `schema.json`
