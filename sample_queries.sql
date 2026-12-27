@@ -1,7 +1,7 @@
 -- GrantPulse US Federal Grant Opportunities sample queries for Snowflake Marketplace
 -- Shared table: GRANTS.OPEN_GRANT_OPPORTUNITIES (schema.table, no database name)
 -- Snapshot: 2026-12-27, 308 rows, 18 columns (see schema.json)
--- These queries do not depend on CURRENT_DATE, so they keep returning rows from the static snapshot.
+-- These queries do not depend on today's date, so they keep returning rows from the static snapshot.
 
 -- 1. Upcoming grant deadlines
 SELECT OPPORTUNITY_NUMBER,
