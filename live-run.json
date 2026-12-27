@@ -1,0 +1,343 @@
+{
+  "job": "job_ab15e6d58c7b4fd9",
+  "generated_at": "2026-12-27T19:57:10+00:00",
+  "source_api": "https://grants.listingrail.com/api/grants",
+  "row_count": 308,
+  "source_total_reported": 308,
+  "snapshot_is_complete_docket": true,
+  "files": {
+    "grantpulse-us-federal-grant-opportunities-sample.csv": {
+      "bytes": 116609,
+      "sha256": "b4f2109e39dc8102daf81cd208b59df07f0d136e3c292d93d4194c0facf5ced9"
+    },
+    "grantpulse-us-federal-grant-opportunities-sample.jsonl": {
+      "bytes": 237574,
+      "sha256": "a1127f8cf3b45ace37fd3358673882f7c6317d48376e8e704eee7f20762d6c99"
+    }
+  },
+  "sample_spot_checks_vs_grants_gov": [
+    {
+      "opportunity_id": "361169",
+      "sample_opportunity_number": "USDA-NIFA-AFRI-011596",
+      "grants_gov_opportunity_number": "USDA-NIFA-AFRI-011596",
+      "sample_title": "Agriculture and Food Research Initiative Competitive Grants Program Education and Workforce Development",
+      "grants_gov_title": "Agriculture and Food Research Initiative Competitive Grants Program Education and Workforce Development",
+      "sample_award_ceiling_usd": null,
+      "grants_gov_award_ceiling": "650000",
+      "number_and_title_match": true
+    },
+    {
+      "opportunity_id": "357112",
+      "sample_opportunity_number": "PAR-25-203",
+      "grants_gov_opportunity_number": "PAR-25-203",
+      "sample_title": "Focused Technology Research and Development (R01 Clinical Trial Not Allowed)",
+      "grants_gov_title": "Focused Technology Research and Development (R01 Clinical Trial Not Allowed)",
+      "sample_award_ceiling_usd": null,
+      "grants_gov_award_ceiling": null,
+      "number_and_title_match": true
+    },
+    {
+      "opportunity_id": "58617",
+      "sample_opportunity_number": "VA-GRANTS-112508-002",
+      "grants_gov_opportunity_number": "VA-GRANTS-112508-002",
+      "sample_title": "State Veterans Home Construction Grant Program",
+      "grants_gov_title": "State Veterans Home Construction Grant Program",
+      "sample_award_ceiling_usd": null,
+      "grants_gov_award_ceiling": "275000000",
+      "number_and_title_match": true
+    }
+  ],
+  "public_mirror": "https://github.com/benthepythondev00/grantpulse-snowflake-sample",
+  "public_mirror_raw_verified": true,
+  "snowflake_listing_status": "not submitted (requires full Snowflake account Capacity or On Demand, ORGADMIN acceptance of Provider and Consumer Terms, approved provider profile and secure share; brief bars signup and spend)",
+  "marketplace_inventory": {
+    "notes": "Snowflake Marketplace has no public REST inventory endpoint like Databricks; the public Marketplace UI was opened in Playwright and the guest SnowscopeSearch service was queried for each term on 2026-12-27. Snowflake categories: 29 (Government id 14, Economy id 17).",
+    "total_listings_for_grants": 747,
+    "total_listings_for_federal_grants": 846,
+    "total_listings_for_grants_gov": 1186,
+    "total_listings_for_nonprofit_grants": 772,
+    "total_listings_for_usaspending": 147,
+    "grantpulse_matches": 0,
+    "listingrail_matches": 0,
+    "grants_gov_matches": 0,
+    "usaspending_matches": 0,
+    "funding_opportunity_matches": 0,
+    "search_terms": {
+      "grantpulse": "0 results (not found)",
+      "listingrail": "0 results (not found)",
+      "grants": "747 results; top: Equity Grants Database (Verity), US Federal Research Grants and the Papers That Acknowledge Them (Civly), US Nonprofit Officers and Finances (Civly); no open Grants.gov opportunities feed",
+      "federal grants": "846 results; top: Civly US Federal Research Grants and the Papers That Acknowledge Them, Banking Analytics Bundle (InSights), Civly Federal Buying Signals; no open Grants.gov opportunities feed",
+      "grants.gov": "1186 results; top: Civly US Federal Research Grants and the Papers That Acknowledge Them, USPTO Patent Intelligence, Snowflake Curated Data (Paid); no open Grants.gov opportunities feed",
+      "nonprofit grants": "772 results; top: Civly US Nonprofit Officers and Finances, Candid nonprofit demographics, Candid nonprofits; no open Grants.gov opportunities feed",
+      "usaspending": "147 results; top: Civly Federal Buying Signals, Civly US Federal Research Grants and the Papers That Acknowledge Them, Morningstar Fund Reference Sample; no open Grants.gov opportunities feed"
+    }
+  },
+  "probes": [
+    {
+      "url": "https://app.snowflake.com/marketplace",
+      "status": 200,
+      "bytes": 117721
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/provider-becoming",
+      "status": 200,
+      "bytes": 244151
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/provider-listings-creating-publishing",
+      "status": 200,
+      "bytes": 331757
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/provider-consumer-policies",
+      "status": 200,
+      "bytes": 265623
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/provider-profiles-managing",
+      "status": 200,
+      "bytes": 242954
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/provider-listings-reference",
+      "status": 200,
+      "bytes": 364351
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/provider-listings-ai-ready",
+      "status": 200,
+      "bytes": 223211
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/provider-listings-referral-link",
+      "status": 200,
+      "bytes": 196941
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/collaboration-listings-legal",
+      "status": 200,
+      "bytes": 189263
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/collaboration-marketplace-about",
+      "status": 200,
+      "bytes": 199688
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/marketplace-agentic-search",
+      "status": 200,
+      "bytes": 205424
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/trust-safety-review-process",
+      "status": 200,
+      "bytes": 192766
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/provider-listings-auto-fulfillment-setup",
+      "status": 200,
+      "bytes": 195222
+    },
+    {
+      "url": "https://docs.snowflake.com/en/collaboration/provider-listings-choose-product-type",
+      "status": 200,
+      "bytes": 230437
+    },
+    {
+      "url": "https://signup.snowflake.com/",
+      "status": 200,
+      "bytes": 17902
+    },
+    {
+      "url": "https://app.snowflake.com/#/provider-studio",
+      "status": 200,
+      "bytes": 117721
+    },
+    {
+      "url": "https://grants.gov/api/terms-conditions",
+      "status": 200,
+      "bytes": 45006
+    },
+    {
+      "url": "https://grants.listingrail.com/health",
+      "status": 200,
+      "bytes": 185
+    },
+    {
+      "url": "https://grants.listingrail.com/api/stats",
+      "status": 200,
+      "bytes": 7945
+    },
+    {
+      "url": "https://grants.listingrail.com/api/grants?limit=2",
+      "status": 200,
+      "bytes": 2103
+    },
+    {
+      "url": "https://grants.listingrail.com/api/grants/export.csv?limit=3",
+      "status": 200,
+      "bytes": 1081
+    },
+    {
+      "url": "https://grants.listingrail.com/api/grants/export.json",
+      "status": 200,
+      "bytes": 40130
+    },
+    {
+      "url": "https://grants.listingrail.com/mcp/",
+      "status": 200,
+      "bytes": 29379
+    },
+    {
+      "url": "https://grants.listingrail.com/openapi.json",
+      "status": 200,
+      "bytes": 21842
+    },
+    {
+      "url": "https://grants.listingrail.com/federal-grant-alerts-api",
+      "status": 200,
+      "bytes": 28862
+    },
+    {
+      "url": "https://grants.listingrail.com/llms.txt",
+      "status": 200,
+      "bytes": 5989
+    },
+    {
+      "url": "https://grants.listingrail.com/apis.json",
+      "status": 200,
+      "bytes": 2397
+    },
+    {
+      "url": "https://grants.listingrail.com/robots.txt",
+      "status": 200,
+      "bytes": 375
+    },
+    {
+      "url": "https://grants.listingrail.com/terms",
+      "status": 200,
+      "bytes": 5869
+    },
+    {
+      "url": "https://grants.listingrail.com/privacy",
+      "status": 200,
+      "bytes": 5814
+    },
+    {
+      "url": "https://grants.listingrail.com/support",
+      "status": 200,
+      "bytes": 5614
+    },
+    {
+      "url": "https://www.instrumentl.com/pricing",
+      "status": 200,
+      "bytes": 297547
+    },
+    {
+      "url": "https://www.highergov.com/pricing/",
+      "status": 200,
+      "bytes": 68244
+    },
+    {
+      "url": "https://opengrants.io/how-opengrants-pricing-works/",
+      "status": 200,
+      "bytes": 34611
+    },
+    {
+      "url": "https://shouldiuse.io/r/instrumentl",
+      "status": 200,
+      "bytes": 82572
+    },
+    {
+      "url": "https://shouldiuse.io/r/highergov",
+      "status": 200,
+      "bytes": 91424
+    },
+    {
+      "url": "https://shouldiuse.io/r/opengrants",
+      "status": 200,
+      "bytes": 85864
+    },
+    {
+      "url": "https://app.snowflake.com/marketplace/listing/GZT1Z14DSO9US",
+      "status": 200,
+      "bytes": 117721
+    },
+    {
+      "url": "https://app.snowflake.com/marketplace/listing/GZT1Z14DSO79T",
+      "status": 200,
+      "bytes": 117721
+    },
+    {
+      "url": "https://app.snowflake.com/marketplace/listing/GZ2FWZ5FDDU",
+      "status": 200,
+      "bytes": 117721
+    },
+    {
+      "url": "https://app.snowflake.com/marketplace/listing/GZTSZMV6SBW",
+      "status": 200,
+      "bytes": 117721
+    },
+    {
+      "url": "https://github.com/benthepythondev00/grantpulse-snowflake-sample",
+      "status": 200,
+      "bytes": 256954
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/README.md",
+      "status": 200,
+      "bytes": 8965
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/DATASET.md",
+      "status": 200,
+      "bytes": 5555
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/metadata-card.json",
+      "status": 200,
+      "bytes": 35052
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/schema.json",
+      "status": 200,
+      "bytes": 4748
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/provenance.json",
+      "status": 200,
+      "bytes": 2517
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/dataset.jsonld",
+      "status": 200,
+      "bytes": 3286
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/grantpulse-us-federal-grant-opportunities-sample.csv",
+      "status": 200,
+      "bytes": 116609
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/grantpulse-us-federal-grant-opportunities-sample.jsonl",
+      "status": 200,
+      "bytes": 237574
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/sample_queries.sql",
+      "status": 200,
+      "bytes": 1502
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/snowflake_setup.sql",
+      "status": 200,
+      "bytes": 5006
+    },
+    {
+      "url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/grantpulse-logo-512.png",
+      "status": 200,
+      "bytes": 8859
+    }
+  ],
+  "unverified_probe_note": "https://www.snowflake.com/marketplace/standard-agreement/ returned HTTP 403 to curl (CDN protection) and is referenced by the Snowflake docs only; Provider Studio offers the same Standard Agreement as a selectable legal term."
+}
