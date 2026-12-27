@@ -1,0 +1,106 @@
+{
+  "dataset": "GrantPulse US Federal Grant Opportunities Sample (Snowflake Marketplace)",
+  "generated_at": "2026-12-27T19:48:49+00:00",
+  "snapshot_date": "2026-12-27",
+  "source_api": "https://grants.listingrail.com/api/grants",
+  "upstream_source": "Grants.gov public REST API (search2 + fetchOpportunity)",
+  "row_count": 308,
+  "source_total_reported": 308,
+  "snapshot_is_complete_docket": true,
+  "source_stats": {
+    "open_grants": 308,
+    "closing_soon_30d": 22,
+    "active_agencies_count": 36,
+    "total_listed_ceiling_usd": 966237999.0
+  },
+  "columns": [
+    "opportunity_id",
+    "opportunity_number",
+    "title",
+    "agency_code",
+    "agency_name",
+    "top_agency_code",
+    "category_name",
+    "eligibility_tags",
+    "award_ceiling_usd",
+    "award_floor_usd",
+    "estimated_funding_usd",
+    "cost_sharing",
+    "open_date",
+    "close_date",
+    "opportunity_status",
+    "cfda_numbers",
+    "official_url",
+    "source_updated_at"
+  ],
+  "field_coverage": {
+    "official_url": "308 of 308 rows (100.0%)",
+    "close_date": "271 of 308 rows (88.0%)",
+    "award_ceiling_usd": "85 of 308 rows (27.6%)",
+    "award_floor_usd": "20 of 308 rows (6.5%)",
+    "estimated_funding_usd": "44 of 308 rows (14.3%)",
+    "eligibility_tags": "308 of 308 rows (100.0%)"
+  },
+  "unique_agencies": 36,
+  "unique_categories": 8,
+  "top_agencies": [
+    [
+      "HHS",
+      239
+    ],
+    [
+      "DOD",
+      22
+    ],
+    [
+      "DOS",
+      11
+    ],
+    [
+      "DOC",
+      10
+    ],
+    [
+      "NSF",
+      10
+    ],
+    [
+      "DOE",
+      5
+    ],
+    [
+      "DOI",
+      3
+    ],
+    [
+      "NASA",
+      3
+    ],
+    [
+      "DOT",
+      2
+    ],
+    [
+      "USDA",
+      1
+    ]
+  ],
+  "excluded_live_api_fields": [
+    "agency_historical_median",
+    "synopsis",
+    "days_until_close",
+    "closing_soon"
+  ],
+  "excluded_reason": "agency_historical_median is a heuristic agency benchmark baseline, not a measured award; synopsis can be templated when Grants.gov supplies none; days_until_close and closing_soon are relative to the generation date and would go stale in a static sample.",
+  "personal_data": false,
+  "files": {
+    "grantpulse-us-federal-grant-opportunities-sample.csv": {
+      "bytes": 116609,
+      "sha256": "b4f2109e39dc8102daf81cd208b59df07f0d136e3c292d93d4194c0facf5ced9"
+    },
+    "grantpulse-us-federal-grant-opportunities-sample.jsonl": {
+      "bytes": 237574,
+      "sha256": "a1127f8cf3b45ace37fd3358673882f7c6317d48376e8e704eee7f20762d6c99"
+    }
+  }
+}

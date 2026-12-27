@@ -1,0 +1,462 @@
+{
+  "metadata_card_version": "1.0",
+  "generated_at": "2026-12-27T19:48:49+00:00",
+  "destination": "Snowflake Marketplace (https://app.snowflake.com/marketplace)",
+  "provider": {
+    "brand": "GrantPulse",
+    "company_brand": "Listingrail",
+    "product": "GrantPulse US Federal Grant Opportunities Feed",
+    "website": "https://grants.listingrail.com",
+    "company_website": "https://listingrail.com",
+    "support_url": "https://grants.listingrail.com/support",
+    "privacy_policy_url": "https://grants.listingrail.com/privacy",
+    "terms_of_use_url": "https://grants.listingrail.com/terms",
+    "support_email": "support@grantpulse.io",
+    "business_email": "support@grantpulse.io",
+    "public_operator_terms": "Listingrail operates GrantPulse; the GrantPulse terms page describes Stripe billing via Listingrail and support email support@grantpulse.io.",
+    "snowflake_provider_status": "Not submitted. Snowflake Marketplace requires a full Snowflake account (Capacity or On Demand); trial and Partner Access accounts are not eligible for Marketplace listings. A provider profile and ORGADMIN acceptance of the Snowflake Provider and Consumer Terms are required before creating a public listing. The job brief bars signup, spend, outreach and permission changes, so Ben must create the full account and accept the terms."
+  },
+  "platform_requirements": {
+    "provider_docs_url": "https://docs.snowflake.com/en/collaboration/provider-becoming",
+    "listing_creation_url": "https://docs.snowflake.com/en/collaboration/provider-listings-creating-publishing",
+    "provider_policies_url": "https://docs.snowflake.com/en/collaboration/provider-consumer-policies",
+    "provider_profiles_url": "https://docs.snowflake.com/en/collaboration/provider-profiles-managing",
+    "listing_reference_url": "https://docs.snowflake.com/en/collaboration/provider-listings-reference",
+    "legal_requirements_url": "https://docs.snowflake.com/en/collaboration/collaboration-listings-legal",
+    "provider_studio_url": "https://app.snowflake.com/#/provider-studio",
+    "marketplace_url": "https://app.snowflake.com/marketplace",
+    "signup_url": "https://signup.snowflake.com/",
+    "standard_agreement_url": "https://www.snowflake.com/marketplace/standard-agreement/",
+    "auto_fulfillment_url": "https://docs.snowflake.com/en/collaboration/provider-listings-auto-fulfillment-setup",
+    "agentic_discovery_url": "https://docs.snowflake.com/en/collaboration/marketplace-agentic-search",
+    "trust_safety_url": "https://docs.snowflake.com/en/collaboration/trust-safety-review-process",
+    "account_requirement_quotes": [
+      "You must use a full Snowflake account, either Capacity or On Demand. Trial and Partner Access accounts are not eligible for Snowflake Marketplace listings. Trial accounts can share data with specified consumers, but not on the Snowflake Marketplace.",
+      "You must not be using a Reader Account.",
+      "You must have the ACCOUNTADMIN role or be assigned a role with provider privileges.",
+      "Before you can become a Snowflake Marketplace provider, an organization administrator (ORGADMIN) needs to review and accept the combined Snowflake Provider and Consumer Terms.",
+      "To offer paid listings or any listings on the Snowflake Marketplace, you must create a provider profile.",
+      "Your provider profile must be approved before you can offer paid listings or marketplace listings.",
+      "Every listing in the Snowflake Marketplace must go through the review and approval process.",
+      "When you publish a listing, it is visible to consumers in all current and future Marketplace regions, but consumers can only get, purchase, or request your product in regions you select."
+    ],
+    "free_path_checked": "No free path to publish a Snowflake Marketplace listing exists. Snowflake docs state Trial and Partner Access accounts are not eligible for Marketplace listings, so the 30-day Snowflake trial cannot publish a public listing. A full Snowflake account (Capacity or On Demand) is required and is usage-billed; Snowflake has no keyless public API to create a provider profile or listing. Paid listings additionally require a billing address in one of Snowflake's listed countries (Australia, Canada, Colombia, Finland, France, Germany, Ireland, Israel, Italy, Japan, Kingdom of Saudi Arabia, Mexico, Netherlands, New Zealand, Norway, Singapore, Sweden, Switzerland, United Kingdom, United States); Bulgaria is not listed, so only a free public listing is staged here.",
+    "provider_policy_quotes": [
+      "You must have all the necessary rights to share or sell your Products.",
+      "Products and Listings may not: ... Advertise or promote anything other than the Product(s) in the Listing.",
+      "Off-platform promotion: Providers may not include in their Listing Information or Products any advertisements, promotions, or opportunities to access or use products or services outside of the Service or Marketplace.",
+      "Within the Listing Information, Providers may not include any actual or synthetic Personal Data, but Providers must describe any types of Personal Data included in their Products.",
+      "Providers must accurately describe the Products they are offering. This includes, for Products that are datasets offered publicly via the Marketplace, accurate descriptions of the update frequency, the geographical scope, region availability, and the completeness of the fields in the tables/views.",
+      "Providers may not publish more than 100 individual listings on the Marketplace.",
+      "Auto-fulfillment isn't available on trial accounts."
+    ],
+    "listing_field_quotes": [
+      "Title: Max 110 characters. Use title case format. Use a high-level, non-generic title. Must be unique across your provider profile.",
+      "Subtitle: Required for public listings. Max 100 characters. Use sentence case. Do not repeat the title.",
+      "Description: Required. The most important field on your listing (250–6000 characters). The description must include: An introduction to your product. Details about the nature of the product: For data products: Details on the product's tables and fields. Use cases for the product.",
+      "Link to Documentation: Required for public listings. A link to additional information about your product. This can be a product page, data dictionary, self-service learning tools, or other related information about the specific product you are listing. Must be publicly accessible on the internet. Link can't be locked behind a login screen.",
+      "Business Needs: Required for public listings. At least 1 business need is required. Select up to 6 business needs that your data product addresses.",
+      "Category: Required for public listings. Categories help consumers find your listing on the Snowflake Marketplace. The category must reflect the product listed. Select up to 3 categories from the available drop-down list.",
+      "Attributes: Required for public listings. Define additional attributes that describe the characteristics of your data product. Ensure these fields are consistent with what is stated in your listing title, description, and other fields.",
+      "Quick Start Examples: Required for public listings with a Secure Share data product. Snowflake recommends including 3–4 sample queries. The query must meet the following requirements: Must return at least one row. Must reference objects that are explicitly in the share. Objects must be qualified using . format. Do not include the database name.",
+      "Data dictionary: You can use a data dictionary to make the contents of your listing visible to consumers. A data dictionary is generated for tables and views within a listing. Listings can also include a preview of data, referred to as a Data Dictionary Data Preview.",
+      "Legal Terms: Required. The service agreement that consumers must accept before accessing your listing. Select one of the following: Standard Agreement for Marketplace Products; Custom; Listing terms will be provided offline (private listings only)."
+    ],
+    "off_platform_link_risk": "Snowflake Provider and Consumer Policies explicitly bar advertisements, promotions, or opportunities to access or use products or services outside the Marketplace in Listing Information or Products. The Snowflake listing description and Documentation link in this kit are dataset-only and contain no paid feed link or pricing. The package README and metadata card carry the paid live feed link outside the Listing Information. If Snowflake review asks for a company-hosted documentation page instead of the public GitHub dataset documentation, use a dataset-only page and do not add the paid feed link to Listing Information."
+  },
+  "provider_profile": {
+    "company_icon_file": "grantpulse-logo-512.png",
+    "company_icon_source": "Rendered at 512x512 PNG from the GrantPulse inline SVG brand mark in frontend/index.html; square, 512x512, 8,859 bytes, under the 2 MB limit.",
+    "company_name": "GrantPulse",
+    "company_name_alternative": "GrantPulse by Listingrail",
+    "company_description": "GrantPulse publishes open US federal grant opportunities from Grants.gov with deadline, eligibility, award and agency fields, plus historical USAspending agency benchmark context in the live product. GrantPulse is a product of Listingrail.",
+    "consumer_contact_email": "support@grantpulse.io",
+    "business_contact_email": "support@grantpulse.io",
+    "technical_contact_email": "support@grantpulse.io",
+    "business_domain_note": "support@grantpulse.io is the published GrantPulse support inbox and GrantPulse is the profile brand. If Snowflake rejects the email domain mismatch with grants.listingrail.com, use support@listingrail.com or profile name GrantPulse by Listingrail and mention the relationship in the description.",
+    "privacy_policy_link": "https://grants.listingrail.com/privacy",
+    "support_link_or_email": "https://grants.listingrail.com/support",
+    "organization_website": "https://grants.listingrail.com",
+    "company_website": "https://listingrail.com"
+  },
+  "listing": {
+    "listing_name": "US Federal Grant Opportunities: Deadlines, Eligibility and Awards",
+    "listing_name_length": 65,
+    "subtitle": "Free 308-row sample of open Grants.gov opportunities for Snowflake",
+    "subtitle_length": 66,
+    "detailed_description": "What is this listing about:\nGrantPulse publishes open US federal grant opportunities from the Grants.gov public API as one normalized table for grant discovery, nonprofit fundraising research, university research offices and public-sector market intelligence.\n\nThis free listing shares a 308-row sample of the open Grants.gov docket captured on 2026-12-27. It covers 36 federal agencies and 8 GrantPulse categories. Each row carries the Grants.gov opportunity ID and number, title, agency code and name, top-level agency, GrantPulse category and eligibility tags, award ceiling, award floor, estimated funding, cost-sharing flag, open and close dates, opportunity status, CFDA numbers, the official Grants.gov detail URL and the last source update timestamp.\n\nScope, scale and value:\n- One table, GRANTS.OPEN_GRANT_OPPORTUNITIES, with 18 columns and 308 rows, shared through a Snowflake secure share.\n- Four Quick Start SQL queries for deadlines, agencies, nonprofit eligibility and award ceilings.\n- A data dictionary with column descriptions and a preview of the table.\n\nCoverage at snapshot time: official Grants.gov detail URL for 308 of 308 rows; close date for 271 of 308 rows (88.0%; 22 opportunities close within 30 days of the snapshot); award ceiling for 85 of 308 rows (27.6%); award floor for 20 of 308 rows (6.5%); estimated funding for 44 of 308 rows (14.3%). Blank award and date cells are real source gaps preserved from Grants.gov, not imputed values. The table contains public agency, program and opportunity fields only and no personal data.\n\nUpdate frequency and scope: this is a static sample snapshot captured 2026-12-27 and is not refreshed in place. The source covers open US federal opportunities at that point in time, including opportunities published from 2010-11-01 through 2026-06-04 with close dates from 2026-12-31 through 2099-01-01. Category and eligibility labels are GrantPulse normalized labels derived from Grants.gov funding activity categories and applicant type codes.\n\nUse cases: find open federal grants by agency, category, deadline, eligibility tag or award ceiling; build nonprofit, university and public-sector funding pipelines; join grant opportunities to internal program or geography data in Snowflake; and research federal funding priorities by agency and topic.\n\nOfficial source: Grants.gov public federal grant opportunity API (api.grants.gov). This product uses the Grants.gov API but is not endorsed or certified by the U.S. Department of Health and Human Services. GrantPulse is not affiliated with Grants.gov, the U.S. Department of Health and Human Services, USAspending.gov or Snowflake, Inc. GrantPulse is a product of Listingrail.",
+    "detailed_description_length": 2692,
+    "publish_to": "Snowflake Marketplace (Public Listing)",
+    "product_type": "Secure share",
+    "access_type": "Free",
+    "attached_share": "GRANTPULSE_MARKETPLACE_SHARE",
+    "attached_table": "GRANTS.OPEN_GRANT_OPPORTUNITIES",
+    "categories": [
+      "14",
+      "17"
+    ],
+    "category_labels": [
+      "Government",
+      "Economy"
+    ],
+    "category_selection_note": "Select Government and Economy (up to 3 allowed). Restricted categories (Cortex AI Ready, Integrated SaaS Applications, Cortex Knowledge Extensions) require attached AI objects or a Connected App and must not be selected for this dataset-only listing.",
+    "business_needs": [
+      {
+        "label": "Market Analysis",
+        "type": "pre-defined if offered",
+        "description": "Compare open federal grant opportunities by agency, category, deadline and award ceiling."
+      },
+      {
+        "label": "Fundamental Analysis",
+        "type": "pre-defined if offered",
+        "description": "Set award and deadline benchmarks for research and grant pipeline planning."
+      },
+      {
+        "label": "Grant opportunity research",
+        "type": "custom (3 words)",
+        "description": "Find open Grants.gov opportunities that match an applicant's organization type, location and program area."
+      },
+      {
+        "label": "Nonprofit fundraising research",
+        "type": "custom (3 words)",
+        "description": "Filter open federal grants tagged for nonprofit 501(c)(3) applicants and compare closing dates."
+      }
+    ],
+    "business_needs_note": "Snowflake requires at least 1 and allows up to 6 business needs. Use pre-defined business needs when the wizard offers them; otherwise enter the 3-word custom needs. Each description is specific to the selected need and avoids repeating the listing description.",
+    "attributes": {
+      "update_frequency": "Static snapshot captured 2026-12-27 (one-time sample; not refreshed in place)",
+      "geographic_coverage": [
+        "United States"
+      ],
+      "geographic_granularity": "Country",
+      "time_range": "2026-12-27 snapshot; open dates 2010-11-01 to 2026-06-04, close dates 2026-12-31 to 2099-01-01",
+      "additional_attributes": [
+        "18 normalized opportunity fields",
+        "Official Grants.gov detail URLs",
+        "Eligibility tag arrays",
+        "Cost sharing flag"
+      ]
+    },
+    "attributes_note": "Update Frequency, Geographic Coverage, Geographic Granularity, Time Range and up to 4 Additional Attributes (2-5 words each, max 80 characters) are required for public listings. Keep every attribute consistent with the title and description.",
+    "documentation_url": "https://github.com/benthepythondev00/grantpulse-snowflake-sample/blob/main/DATASET.md",
+    "documentation_url_raw": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/DATASET.md",
+    "privacy_policy_url": "https://grants.listingrail.com/privacy",
+    "terms_of_service_choice": "Standard Agreement for Marketplace Products",
+    "terms_of_service_url": "https://www.snowflake.com/marketplace/standard-agreement/",
+    "custom_terms_url_alternative": "https://grants.listingrail.com/terms",
+    "support_url": "https://grants.listingrail.com/support",
+    "quick_start_queries": [
+      {
+        "title": "Upcoming grant deadlines",
+        "description": "Show the next 15 open opportunities by application close date using the static snapshot.",
+        "sql": "SELECT OPPORTUNITY_NUMBER,\n       TITLE,\n       AGENCY_NAME,\n       CLOSE_DATE,\n       AWARD_CEILING_USD,\n       OFFICIAL_URL\nFROM GRANTS.OPEN_GRANT_OPPORTUNITIES\nWHERE CLOSE_DATE IS NOT NULL\nORDER BY CLOSE_DATE, OPPORTUNITY_ID\nLIMIT 15;"
+      },
+      {
+        "title": "Open grant opportunities by top-level agency",
+        "description": "Count open opportunities and sum listed award ceilings by top-level federal agency.",
+        "sql": "SELECT TOP_AGENCY_CODE,\n       COUNT(*) AS OPPORTUNITIES,\n       SUM(COALESCE(AWARD_CEILING_USD, 0)) AS LISTED_CEILING_USD\nFROM GRANTS.OPEN_GRANT_OPPORTUNITIES\nGROUP BY TOP_AGENCY_CODE\nORDER BY OPPORTUNITIES DESC;"
+      },
+      {
+        "title": "Nonprofit-eligible grants by category",
+        "description": "Count open opportunities tagged nonprofit-501c3 in each GrantPulse category.",
+        "sql": "SELECT CATEGORY_NAME,\n       COUNT(*) AS OPPORTUNITIES\nFROM GRANTS.OPEN_GRANT_OPPORTUNITIES\nWHERE ARRAY_TO_STRING(ELIGIBILITY_TAGS, ';') LIKE '%nonprofit-501c3%'\nGROUP BY CATEGORY_NAME\nORDER BY OPPORTUNITIES DESC;"
+      },
+      {
+        "title": "Largest listed award ceilings",
+        "description": "Show the 15 opportunities with the largest published award ceilings; rows with no published ceiling are excluded.",
+        "sql": "SELECT OPPORTUNITY_NUMBER,\n       TITLE,\n       AGENCY_NAME,\n       AWARD_CEILING_USD,\n       CLOSE_DATE,\n       OFFICIAL_URL\nFROM GRANTS.OPEN_GRANT_OPPORTUNITIES\nWHERE AWARD_CEILING_USD IS NOT NULL\nORDER BY AWARD_CEILING_USD DESC, OPPORTUNITY_ID\nLIMIT 15;"
+      }
+    ],
+    "data_dictionary": {
+      "enabled": true,
+      "data_preview": true,
+      "featured_object": "GRANTS.OPEN_GRANT_OPPORTUNITIES",
+      "column_descriptions_source": "snowflake_setup.sql COMMENT clauses and docs/submission-kit/snowflake/DATASET.md",
+      "pii_columns": [],
+      "note": "Data preview is opt-in. Enable it in Provider Studio and confirm the preview shows the 308 sample rows with no PII masking needed."
+    },
+    "region_availability": {
+      "recommended": "Start with the account's local Snowflake region only to avoid auto-fulfillment replication charges; expand to more regions after review if usage justifies the cost.",
+      "default": "All Regions (Snowflake default; remote-region fulfillment uses auto-fulfillment and may incur replication costs)",
+      "note": "A published listing is visible in all current and future Marketplace regions, but consumers can only get the product in regions selected. Auto-fulfillment isn't available on trial accounts and incurs provider cost in remote regions; the brief bars new spend, so keep the initial region footprint small unless Ben approves the cost."
+    },
+    "review_and_publish": "Submit for Approval, wait for the Approved state and email notification to business and technical contacts, then select Publish. After publishing, record the public listing URL (https://app.snowflake.com/marketplace/listing/<listing_id>) and referral link (https://signup.snowflake.com/?listing=<listing_id>)."
+  },
+  "data_attributes": [
+    {
+      "name": "opportunity_id",
+      "json_type": "string",
+      "snowflake_type": "VARCHAR",
+      "nullable": false,
+      "description": "Grants.gov opportunity ID."
+    },
+    {
+      "name": "opportunity_number",
+      "json_type": "string",
+      "snowflake_type": "VARCHAR",
+      "nullable": false,
+      "description": "Grants.gov funding opportunity number."
+    },
+    {
+      "name": "title",
+      "json_type": "string",
+      "snowflake_type": "VARCHAR",
+      "nullable": false,
+      "description": "Opportunity title as published by Grants.gov."
+    },
+    {
+      "name": "agency_code",
+      "json_type": "string",
+      "snowflake_type": "VARCHAR",
+      "nullable": false,
+      "description": "Grants.gov agency code for the administering office or agency."
+    },
+    {
+      "name": "agency_name",
+      "json_type": "string",
+      "snowflake_type": "VARCHAR",
+      "nullable": false,
+      "description": "Administering federal agency or office name as published by Grants.gov."
+    },
+    {
+      "name": "top_agency_code",
+      "json_type": "string",
+      "snowflake_type": "VARCHAR",
+      "nullable": false,
+      "description": "Top-level federal agency code derived from agency_code (for example HHS, NSF, DOD, USDA)."
+    },
+    {
+      "name": "category_name",
+      "json_type": "string",
+      "snowflake_type": "VARCHAR",
+      "nullable": false,
+      "description": "GrantPulse normalized category label mapped from the Grants.gov funding activity category or inferred when Grants.gov supplies none."
+    },
+    {
+      "name": "eligibility_tags",
+      "json_type": "array<string>",
+      "snowflake_type": "ARRAY",
+      "nullable": false,
+      "description": "GrantPulse normalized applicant eligibility tags mapped from Grants.gov applicant type codes (nonprofit-501c3, higher-ed, state-local-gov, small-business-sbir, healthcare, tribal, or broad defaults when Grants.gov omits applicant types)."
+    },
+    {
+      "name": "award_ceiling_usd",
+      "json_type": "number|null",
+      "snowflake_type": "NUMBER(38,2)",
+      "nullable": true,
+      "description": "Award ceiling in USD as published by Grants.gov; NULL when Grants.gov does not publish one."
+    },
+    {
+      "name": "award_floor_usd",
+      "json_type": "number|null",
+      "snowflake_type": "NUMBER(38,2)",
+      "nullable": true,
+      "description": "Award floor in USD as published by Grants.gov; NULL when Grants.gov does not publish one."
+    },
+    {
+      "name": "estimated_funding_usd",
+      "json_type": "number|null",
+      "snowflake_type": "NUMBER(38,2)",
+      "nullable": true,
+      "description": "Estimated program funding in USD as published by Grants.gov; NULL when Grants.gov does not publish one."
+    },
+    {
+      "name": "cost_sharing",
+      "json_type": "boolean",
+      "snowflake_type": "BOOLEAN",
+      "nullable": false,
+      "description": "Whether Grants.gov marks cost sharing as required (true) or not (false)."
+    },
+    {
+      "name": "open_date",
+      "json_type": "string",
+      "snowflake_type": "DATE",
+      "nullable": true,
+      "description": "Opportunity open or posting date; NULL when Grants.gov omits it."
+    },
+    {
+      "name": "close_date",
+      "json_type": "string",
+      "snowflake_type": "DATE",
+      "nullable": true,
+      "description": "Application close date; NULL when Grants.gov omits it or the opportunity is eligible on a rolling basis."
+    },
+    {
+      "name": "opportunity_status",
+      "json_type": "string",
+      "snowflake_type": "VARCHAR",
+      "nullable": false,
+      "description": "Grants.gov opportunity status at snapshot time (for example posted)."
+    },
+    {
+      "name": "cfda_numbers",
+      "json_type": "array<string>",
+      "snowflake_type": "ARRAY",
+      "nullable": true,
+      "description": "CFDA / Assistance Listing numbers attached to the opportunity by Grants.gov."
+    },
+    {
+      "name": "official_url",
+      "json_type": "string",
+      "snowflake_type": "VARCHAR",
+      "nullable": false,
+      "description": "Official Grants.gov detail page URL for the opportunity."
+    },
+    {
+      "name": "source_updated_at",
+      "json_type": "string",
+      "snowflake_type": "TIMESTAMP_TZ",
+      "nullable": false,
+      "description": "Timestamp of the GrantPulse ingest run that last updated this opportunity record."
+    }
+  ],
+  "data_volume": {
+    "sample_rows": 308,
+    "live_open_grants_at_snapshot": 308,
+    "unique_agencies": 36,
+    "categories": 8,
+    "closing_soon_30d_at_snapshot": 22,
+    "total_listed_ceiling_usd_at_snapshot": 966237999
+  },
+  "data_quality": {
+    "source_fields": "Opportunity fields are copied from the live GrantPulse API, which normalizes the Grants.gov public API. No synthetic rows or values were added.",
+    "normalized_labels": "category_name and eligibility_tags are GrantPulse normalized labels derived from Grants.gov funding activity categories and applicant type codes; rows without source applicant types receive documented broad defaults.",
+    "blank_policy": "Award and date fields remain NULL where Grants.gov or the GrantPulse ingest supplies no value.",
+    "coverage": {
+      "official_url": "308 of 308 rows (100.0%)",
+      "close_date": "271 of 308 rows (88.0%)",
+      "award_ceiling_usd": "85 of 308 rows (27.6%)",
+      "award_floor_usd": "20 of 308 rows (6.5%)",
+      "estimated_funding_usd": "44 of 308 rows (14.3%)",
+      "eligibility_tags": "308 of 308 rows (100.0%)"
+    },
+    "unique_opportunity_ids": "308 of 308 (0 duplicates)",
+    "personal_data": false,
+    "excluded_fields_note": "agency_historical_median is a heuristic agency benchmark baseline, not a measured award; synopsis can be templated when Grants.gov supplies none; days_until_close and closing_soon are relative to the generation date and would go stale in a static sample."
+  },
+  "source": {
+    "name": "Grants.gov public federal grant opportunities API",
+    "upstream_url": "https://www.grants.gov/",
+    "api_url": "https://api.grants.gov/v1/api/search2",
+    "normalization": "GrantPulse daily ingest (search2 + fetchOpportunity)",
+    "agency_benchmark_context": "USAspending.gov public spending data is used for agency benchmark context in the live product; this sample excludes estimated benchmark values.",
+    "official_source_note": "Official source: Grants.gov public federal grant opportunity API (api.grants.gov).",
+    "attribution_notice": "This product uses the Grants.gov API but is not endorsed or certified by the U.S. Department of Health and Human Services.",
+    "affiliation_disclaimer": "GrantPulse is not affiliated with Grants.gov, the U.S. Department of Health and Human Services or USAspending.gov."
+  },
+  "pricing": {
+    "currency": "USD",
+    "snowflake_listing_price": "Free public sample listing",
+    "free_tier": "GET /api/grants keyless up to 200 rows per call; CSV and JSON export 25 rows keyless; MCP tools up to 10 rows per call keyless",
+    "plans": [
+      {
+        "name": "Solo",
+        "monthly": "$79/month",
+        "annual_prepaid": "$790/year (save $158)"
+      },
+      {
+        "name": "Team (5 seats)",
+        "monthly": "$149/month",
+        "annual_prepaid": "$1,490/year (save $298)"
+      }
+    ],
+    "pricing_url": "https://grants.listingrail.com/#pricing",
+    "paid_listing_note": "Snowflake Marketplace paid listings require the provider billing address to be in an eligible country; Bulgaria is not in the published list (checked 2026-12-27), and the listing policies bar off-platform promotion. This kit stages a free public sample listing only; the live GrantPulse feed is sold on grants.listingrail.com."
+  },
+  "license_terms": "Public US federal grant opportunity data compiled by GrantPulse from the Grants.gov public API. Snowflake listing legal terms: Standard Agreement for Marketplace Products (https://www.snowflake.com/marketplace/standard-agreement/). Product terms of use: https://grants.listingrail.com/terms. Upstream Grants.gov API terms require the attribution notice above and prohibit implying endorsement.",
+  "snowflake_setup": {
+    "database": "GRANTPULSE_MARKETPLACE",
+    "schema": "GRANTS",
+    "table": "OPEN_GRANT_OPPORTUNITIES",
+    "share": "GRANTPULSE_MARKETPLACE_SHARE",
+    "sample_upload_csv": "grantpulse-us-federal-grant-opportunities-sample.csv",
+    "sample_upload_jsonl": "grantpulse-us-federal-grant-opportunities-sample.jsonl",
+    "load_sql_file": "snowflake_setup.sql",
+    "quick_start_sql_file": "sample_queries.sql",
+    "steps": [
+      "Ben creates or converts a full Snowflake account (Capacity or On Demand; trial and Partner Access accounts are not eligible) and confirms the billing/region choice and any usage cost.",
+      "ORGADMIN accepts the Snowflake Provider and Consumer Terms in Snowsight: Admin > Terms > Snowflake Marketplace > Accept Terms & Conditions.",
+      "Create the provider profile in Marketplace > Provider Studio > Profiles > + Create profile using provider_profile values and grantpulse-logo-512.png; submit for approval.",
+      "After provider profile approval, open a Snowsight SQL worksheet with ACCOUNTADMIN and run snowflake_setup.sql, replacing <local-path> and running the PUT command for the sample JSONL; verify ROW_COUNT = 308.",
+      "In Provider Studio select Create Listing > Snowflake Marketplace; title, subtitle, profile, Product type Secure share, attach existing share GRANTPULSE_MARKETPLACE_SHARE, Access type Free.",
+      "Configure description, documentation URL, business needs, categories, attributes, four Quick Start SQL queries, data dictionary preview and Standard Agreement legal terms from this metadata card.",
+      "Choose region availability (start with the local region unless Ben approves auto-fulfillment replication cost), then Submit for Approval.",
+      "After approval, select Publish, record the public listing URL and referral link, and verify listing fields, data dictionary preview, quick start rows, search rank and search categories."
+    ]
+  },
+  "mcp_listing": {
+    "status": "Optional secondary listing after the dataset listing is live; not part of the primary dataset kit.",
+    "server_url": "https://grants.listingrail.com/mcp/",
+    "tools": [
+      "search_grants",
+      "get_grant_details",
+      "list_agencies",
+      "list_categories",
+      "get_closing_soon_grants"
+    ],
+    "auth": "Keyless for the public tier (up to 10 rows per tool call); no OAuth or bearer token required.",
+    "policy_requirements": [
+      "Providers must make available in the listing description or publicly linked documentation: what data tools access and send to the Provider's server; whether any tools perform write, create, update, delete, or other destructive operations; how prompts and query context are handled, including logging, retention, and use for model training; any external APIs or services the server calls beyond its primary endpoint.",
+      "Providers must own or control the endpoints and domains their server connects to.",
+      "Tool descriptions must not contain hidden, obfuscated, or encoded instructions.",
+      "Servers may only access the session or query context needed to run the requested tool.",
+      "Providers must notify Consumers and Snowflake before breaking changes such as renaming tools, changing tool input schemas, or changing the endpoint URL, authentication method, or OAuth configuration."
+    ],
+    "mcp_compliance_facts": {
+      "data_sent": "Read-only public Grants.gov opportunity rows from the GrantPulse API; tool calls send query filters and return up to 10 rows per call on the free tier.",
+      "destructive_operations": false,
+      "prompt_logging_or_training": "The MCP server does not log prompts or use query context for model training; it forwards tool arguments to the public Grants.gov-backed GrantPulse API.",
+      "external_services": "Grants.gov public API and USAspending.gov public data via the GrantPulse API; endpoint domain grants.listingrail.com is owned by Listingrail."
+    }
+  },
+  "sample": {
+    "snapshot_date": "2026-12-27",
+    "row_count": 308,
+    "csv_file": "grantpulse-us-federal-grant-opportunities-sample.csv",
+    "jsonl_file": "grantpulse-us-federal-grant-opportunities-sample.jsonl",
+    "csv_bytes": 116609,
+    "jsonl_bytes": 237574,
+    "csv_sha256": "b4f2109e39dc8102daf81cd208b59df07f0d136e3c292d93d4194c0facf5ced9",
+    "jsonl_sha256": "a1127f8cf3b45ace37fd3358673882f7c6317d48376e8e704eee7f20762d6c99",
+    "contains_personal_data": false,
+    "snowflake_upload_fit": "CSV is 116,609 bytes and JSONL is 237,574 bytes; both are tiny for Snowflake stages. Load JSONL so ELIGIBILITY_TAGS and CFDA_NUMBERS stay arrays, awards stay NUMBER(38,2), dates stay DATE and SOURCE_UPDATED_AT stays TIMESTAMP_TZ.",
+    "public_mirror": {
+      "repo_url": "https://github.com/benthepythondev00/grantpulse-snowflake-sample",
+      "readme_url": "https://github.com/benthepythondev00/grantpulse-snowflake-sample/blob/main/README.md",
+      "dataset_doc_url": "https://github.com/benthepythondev00/grantpulse-snowflake-sample/blob/main/DATASET.md",
+      "csv_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/grantpulse-us-federal-grant-opportunities-sample.csv",
+      "jsonl_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/grantpulse-us-federal-grant-opportunities-sample.jsonl",
+      "metadata_card_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/metadata-card.json",
+      "schema_url": "https://raw.githubusercontent.com/benthepythondev00/grantpulse-snowflake-sample/main/schema.json",
+      "verified_at": "2026-12-27"
+    }
+  },
+  "live_feed": {
+    "api_url": "https://grants.listingrail.com/api/grants",
+    "export_csv_url": "https://grants.listingrail.com/api/grants/export.csv",
+    "export_json_url": "https://grants.listingrail.com/api/grants/export.json",
+    "docs_url": "https://grants.listingrail.com/federal-grant-alerts-api",
+    "openapi_url": "https://grants.listingrail.com/openapi.json",
+    "mcp_url": "https://grants.listingrail.com/mcp/",
+    "llms_txt_url": "https://grants.listingrail.com/llms.txt",
+    "pricing_url": "https://grants.listingrail.com/#pricing",
+    "free_tier": "Keyless GET /api/grants up to 200 rows per call; keyless CSV and JSON export capped at 25 rows; five keyless MCP tools up to 10 rows per call",
+    "paid_tier": "Solo $79/month or $790/year; Team $149/month or $1,490/year; paid exports up to 5,000 rows",
+    "listing_information_use": "Do not place these links or prices in Snowflake Listing Information; Snowflake Provider and Consumer Policies prohibit off-platform promotion. Use them in the package README, metadata card and public sample mirror."
+  },
+  "provenance": {
+    "generated_at": "2026-12-27T19:48:49+00:00",
+    "sample_generated_at": "2026-12-27T19:48:49+00:00",
+    "source_api": "https://grants.listingrail.com/api/grants",
+    "upstream_source": "Grants.gov public REST API (search2 + fetchOpportunity)",
+    "row_count": 308,
+    "source_total_reported": 308,
+    "snapshot_is_complete_docket": true,
+    "excluded_live_api_fields": [
+      "agency_historical_median",
+      "synopsis",
+      "days_until_close",
+      "closing_soon"
+    ]
+  }
+}
