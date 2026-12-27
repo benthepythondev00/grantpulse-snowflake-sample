@@ -403,10 +403,10 @@
       "Providers must notify Consumers and Snowflake before breaking changes such as renaming tools, changing tool input schemas, or changing the endpoint URL, authentication method, or OAuth configuration."
     ],
     "mcp_compliance_facts": {
-      "data_sent": "Read-only public Grants.gov opportunity rows from the GrantPulse API; tool calls send query filters and return up to 10 rows per call on the free tier.",
+      "data_sent": "Read-only public Grants.gov opportunity rows; tool calls send query filters and return up to 10 rows per call on the free tier.",
       "destructive_operations": false,
-      "prompt_logging_or_training": "The MCP server does not log prompts or use query context for model training; it forwards tool arguments to the public Grants.gov-backed GrantPulse API.",
-      "external_services": "Grants.gov public API and USAspending.gov public data via the GrantPulse API; endpoint domain grants.listingrail.com is owned by Listingrail."
+      "prompt_logging_or_training": "GrantPulse's MCP handler does not persist prompts or use query context for model training; it forwards tool arguments to the GrantPulse public API, which reads GrantPulse's own public grant database.",
+      "external_services": "The GrantPulse database is refreshed daily from the Grants.gov public API and uses USAspending.gov public data for agency benchmark context; the MCP server reads the GrantPulse API on grants.listingrail.com, a domain owned by Listingrail."
     }
   },
   "sample": {
