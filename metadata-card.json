@@ -204,7 +204,37 @@
       "unique_opportunity_ids": "308 of 308 (0 duplicates)",
       "personal_data": false,
       "excluded_fields_note": "agency_historical_median is a heuristic agency benchmark baseline, not a measured award; synopsis can be templated when Grants.gov supplies none; days_until_close and closing_soon are relative to the generation date and would go stale in a static sample."
-    }
+    },
+    "source": {
+      "name": "Grants.gov public federal grant opportunities API",
+      "upstream_url": "https://www.grants.gov/",
+      "api_url": "https://api.grants.gov/v1/api/search2",
+      "normalization": "GrantPulse daily ingest (search2 + fetchOpportunity)",
+      "agency_benchmark_context": "USAspending.gov public spending data is used for agency benchmark context in the live product; this sample excludes estimated benchmark values.",
+      "official_source_note": "Official source: Grants.gov public federal grant opportunity API (api.grants.gov).",
+      "attribution_notice": "This product uses the Grants.gov API but is not endorsed or certified by the U.S. Department of Health and Human Services.",
+      "affiliation_disclaimer": "GrantPulse is not affiliated with Grants.gov, the U.S. Department of Health and Human Services or USAspending.gov."
+    },
+    "pricing": {
+      "currency": "USD",
+      "snowflake_listing_price": "Free public sample listing",
+      "free_tier": "GET /api/grants keyless up to 200 rows per call; CSV and JSON export 25 rows keyless; MCP tools up to 10 rows per call keyless",
+      "plans": [
+        {
+          "name": "Solo",
+          "monthly": "$79/month",
+          "annual_prepaid": "$790/year (save $158)"
+        },
+        {
+          "name": "Team (5 seats)",
+          "monthly": "$149/month",
+          "annual_prepaid": "$1,490/year (save $298)"
+        }
+      ],
+      "pricing_url": "https://grants.listingrail.com/#pricing",
+      "paid_listing_note": "Snowflake Marketplace paid listings require the provider billing address to be in an eligible country; Bulgaria is not in the published list (checked 2026-12-27), and the listing policies bar off-platform promotion. This kit stages a free public sample listing only; the live GrantPulse feed is sold on grants.listingrail.com."
+    },
+    "license_terms": "Public US federal grant opportunity data compiled by GrantPulse from the Grants.gov public API. Snowflake listing legal terms: Standard Agreement for Marketplace Products (https://www.snowflake.com/marketplace/standard-agreement/). Product terms of use: https://grants.listingrail.com/terms. Upstream Grants.gov API terms require the attribution notice above and prohibit implying endorsement."
   },
   "data_attributes": [
     {
@@ -334,36 +364,6 @@
       "description": "Timestamp of the GrantPulse ingest run that last updated this opportunity record."
     }
   ],
-  "source": {
-    "name": "Grants.gov public federal grant opportunities API",
-    "upstream_url": "https://www.grants.gov/",
-    "api_url": "https://api.grants.gov/v1/api/search2",
-    "normalization": "GrantPulse daily ingest (search2 + fetchOpportunity)",
-    "agency_benchmark_context": "USAspending.gov public spending data is used for agency benchmark context in the live product; this sample excludes estimated benchmark values.",
-    "official_source_note": "Official source: Grants.gov public federal grant opportunity API (api.grants.gov).",
-    "attribution_notice": "This product uses the Grants.gov API but is not endorsed or certified by the U.S. Department of Health and Human Services.",
-    "affiliation_disclaimer": "GrantPulse is not affiliated with Grants.gov, the U.S. Department of Health and Human Services or USAspending.gov."
-  },
-  "pricing": {
-    "currency": "USD",
-    "snowflake_listing_price": "Free public sample listing",
-    "free_tier": "GET /api/grants keyless up to 200 rows per call; CSV and JSON export 25 rows keyless; MCP tools up to 10 rows per call keyless",
-    "plans": [
-      {
-        "name": "Solo",
-        "monthly": "$79/month",
-        "annual_prepaid": "$790/year (save $158)"
-      },
-      {
-        "name": "Team (5 seats)",
-        "monthly": "$149/month",
-        "annual_prepaid": "$1,490/year (save $298)"
-      }
-    ],
-    "pricing_url": "https://grants.listingrail.com/#pricing",
-    "paid_listing_note": "Snowflake Marketplace paid listings require the provider billing address to be in an eligible country; Bulgaria is not in the published list (checked 2026-12-27), and the listing policies bar off-platform promotion. This kit stages a free public sample listing only; the live GrantPulse feed is sold on grants.listingrail.com."
-  },
-  "license_terms": "Public US federal grant opportunity data compiled by GrantPulse from the Grants.gov public API. Snowflake listing legal terms: Standard Agreement for Marketplace Products (https://www.snowflake.com/marketplace/standard-agreement/). Product terms of use: https://grants.listingrail.com/terms. Upstream Grants.gov API terms require the attribution notice above and prohibit implying endorsement.",
   "snowflake_setup": {
     "database": "GRANTPULSE_MARKETPLACE",
     "schema": "GRANTS",
