@@ -180,7 +180,31 @@
       "default": "All Regions (Snowflake default; remote-region fulfillment uses auto-fulfillment and may incur replication costs)",
       "note": "A published listing is visible in all current and future Marketplace regions, but consumers can only get the product in regions selected. Auto-fulfillment isn't available on trial accounts and incurs provider cost in remote regions; the brief bars new spend, so keep the initial region footprint small unless Ben approves the cost."
     },
-    "review_and_publish": "Submit for Approval, wait for the Approved state and email notification to business and technical contacts, then select Publish. After publishing, record the public listing URL (https://app.snowflake.com/marketplace/listing/<listing_id>) and referral link (https://signup.snowflake.com/?listing=<listing_id>)."
+    "review_and_publish": "Submit for Approval, wait for the Approved state and email notification to business and technical contacts, then select Publish. After publishing, record the public listing URL (https://app.snowflake.com/marketplace/listing/<listing_id>) and referral link (https://signup.snowflake.com/?listing=<listing_id>).",
+    "data_volume": {
+      "sample_rows": 308,
+      "live_open_grants_at_snapshot": 308,
+      "unique_agencies": 36,
+      "categories": 8,
+      "closing_soon_30d_at_snapshot": 22,
+      "total_listed_ceiling_usd_at_snapshot": 966237999
+    },
+    "data_quality": {
+      "source_fields": "Opportunity fields are copied from the live GrantPulse API, which normalizes the Grants.gov public API. No synthetic rows or values were added.",
+      "normalized_labels": "category_name and eligibility_tags are GrantPulse normalized labels derived from Grants.gov funding activity categories and applicant type codes; rows without source applicant types receive documented broad defaults.",
+      "blank_policy": "Award and date fields remain NULL where Grants.gov or the GrantPulse ingest supplies no value.",
+      "coverage": {
+        "official_url": "308 of 308 rows (100.0%)",
+        "close_date": "271 of 308 rows (88.0%)",
+        "award_ceiling_usd": "85 of 308 rows (27.6%)",
+        "award_floor_usd": "20 of 308 rows (6.5%)",
+        "estimated_funding_usd": "44 of 308 rows (14.3%)",
+        "eligibility_tags": "308 of 308 rows (100.0%)"
+      },
+      "unique_opportunity_ids": "308 of 308 (0 duplicates)",
+      "personal_data": false,
+      "excluded_fields_note": "agency_historical_median is a heuristic agency benchmark baseline, not a measured award; synopsis can be templated when Grants.gov supplies none; days_until_close and closing_soon are relative to the generation date and would go stale in a static sample."
+    }
   },
   "data_attributes": [
     {
@@ -310,30 +334,6 @@
       "description": "Timestamp of the GrantPulse ingest run that last updated this opportunity record."
     }
   ],
-  "data_volume": {
-    "sample_rows": 308,
-    "live_open_grants_at_snapshot": 308,
-    "unique_agencies": 36,
-    "categories": 8,
-    "closing_soon_30d_at_snapshot": 22,
-    "total_listed_ceiling_usd_at_snapshot": 966237999
-  },
-  "data_quality": {
-    "source_fields": "Opportunity fields are copied from the live GrantPulse API, which normalizes the Grants.gov public API. No synthetic rows or values were added.",
-    "normalized_labels": "category_name and eligibility_tags are GrantPulse normalized labels derived from Grants.gov funding activity categories and applicant type codes; rows without source applicant types receive documented broad defaults.",
-    "blank_policy": "Award and date fields remain NULL where Grants.gov or the GrantPulse ingest supplies no value.",
-    "coverage": {
-      "official_url": "308 of 308 rows (100.0%)",
-      "close_date": "271 of 308 rows (88.0%)",
-      "award_ceiling_usd": "85 of 308 rows (27.6%)",
-      "award_floor_usd": "20 of 308 rows (6.5%)",
-      "estimated_funding_usd": "44 of 308 rows (14.3%)",
-      "eligibility_tags": "308 of 308 rows (100.0%)"
-    },
-    "unique_opportunity_ids": "308 of 308 (0 duplicates)",
-    "personal_data": false,
-    "excluded_fields_note": "agency_historical_median is a heuristic agency benchmark baseline, not a measured award; synopsis can be templated when Grants.gov supplies none; days_until_close and closing_soon are relative to the generation date and would go stale in a static sample."
-  },
   "source": {
     "name": "Grants.gov public federal grant opportunities API",
     "upstream_url": "https://www.grants.gov/",
